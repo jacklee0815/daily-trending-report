@@ -1,116 +1,4 @@
 {
-  "2026-11-16": [
-    {
-      "key": "trend:predators vs sharks",
-      "asin": "trend:predators vs sharks",
-      "title": "predators vs sharks",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=predators%20vs%20sharks&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 1
-    },
-    {
-      "key": "trend:canucks vs golden knights",
-      "asin": "trend:canucks vs golden knights",
-      "title": "canucks vs golden knights",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=canucks%20vs%20golden%20knights&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 2
-    },
-    {
-      "key": "trend:amen thompson",
-      "asin": "trend:amen thompson",
-      "title": "amen thompson",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=amen%20thompson&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 3
-    },
-    {
-      "key": "trend:knicks vs toronto raptors match player stats",
-      "asin": "trend:knicks vs toronto raptors match player stats",
-      "title": "knicks vs toronto raptors match player stats",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=knicks%20vs%20toronto%20raptors%20match%20player%20stats&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 4
-    },
-    {
-      "key": "trend:thunder vs kings",
-      "asin": "trend:thunder vs kings",
-      "title": "thunder vs kings",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=thunder%20vs%20kings&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 5
-    },
-    {
-      "key": "trend:coastal carolina vs wisconsin",
-      "asin": "trend:coastal carolina vs wisconsin",
-      "title": "coastal carolina vs wisconsin",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=coastal%20carolina%20vs%20wisconsin&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 6
-    },
-    {
-      "key": "trend:jamal shead",
-      "asin": "trend:jamal shead",
-      "title": "jamal shead",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=jamal%20shead&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 7
-    },
-    {
-      "key": "trend:dutton ranch season 2",
-      "asin": "trend:dutton ranch season 2",
-      "title": "dutton ranch season 2",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=dutton%20ranch%20season%202&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 8
-    },
-    {
-      "key": "trend:chargers vs ravens",
-      "asin": "trend:chargers vs ravens",
-      "title": "chargers vs ravens",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=chargers%20vs%20ravens&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 9
-    },
-    {
-      "key": "trend:anthony davis",
-      "asin": "trend:anthony davis",
-      "title": "anthony davis",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=anthony%20davis&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 10
-    }
-  ],
   "2026-11-17": [
     {
       "key": "B0BQZFVJTB",
@@ -3915,6 +3803,261 @@
       "title": "kurt russell",
       "price_usd": 0.0,
       "url": "https://www.amazon.com/s?k=kurt%20russell&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 10
+    }
+  ],
+  "2026-11-30": [
+    {
+      "key": "B0GZ4PN8BP",
+      "asin": "B0GZ4PN8BP",
+      "title": "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy | Slow-Flow Glitter Squishy Sensory Toys, Squeeze Stress Ball for Kids and Teens, Satisfying Sugar Squish Fidget",
+      "price_usd": 8.99,
+      "url": "https://www.amazon.com/Horizon-Group-USA-Slimygloop-Satisfying/dp/B0GZ4PN8BP/ref=zg_bs_g_toys-and-games_d_sccl_4/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81ipB-3b6JL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 7
+    },
+    {
+      "key": "B0GFBS368G",
+      "asin": "B0GFBS368G",
+      "title": "Emotional Support Pals Cheez-It Plush by Relatable, Secret Santa Gifts | Cheez-It Plush and Cute Stuff, Stocking Stuffers for Teens, Gift Ideas for All Ages, Includes 5 Plushies with Carrying Basket",
+      "price_usd": 16.99,
+      "url": "https://www.amazon.com/Emotional-Support-Pals-Cheez-ItTM-Relatable/dp/B0GFBS368G/ref=zg_bs_g_toys-and-games_d_sccl_8/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71YYqeEf13L._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 15
+    },
+    {
+      "key": "B0FYJ7PWBY",
+      "asin": "B0FYJ7PWBY",
+      "title": "Color Stack Challenge, Color Matching Game by Relatable | Fast Paced Puzzle Game for Parties & Family Game Night, Christmas Games, Includes 2 Racks, 50 Cards, 80 Rings",
+      "price_usd": 19.97,
+      "url": "https://www.amazon.com/Color-Stack-Challenge-Relatable-Instructions/dp/B0FYJ7PWBY/ref=zg_bs_g_toys-and-games_d_sccl_11/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81EDmcJkDSL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 21
+    },
+    {
+      "key": "B0G2SZQS1C",
+      "asin": "B0G2SZQS1C",
+      "title": "LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Bedroom, 253 Pieces, Gift Idea",
+      "price_usd": 18.39,
+      "url": "https://www.amazon.com/LEGO-6588546-TBD-Botanicals-11506/dp/B0G2SZQS1C/ref=zg_bs_g_toys-and-games_d_sccl_14/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71FGzuut8fL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 27
+    },
+    {
+      "key": "B0CHS2VNHC",
+      "asin": "B0CHS2VNHC",
+      "title": "YLL Mini Karaoke Machine Kids, Christmas Birthday Gifts for Girls Ages 3-12 | 2 Rechargeable Wireless Mics, 5 Magic Voices, Portable Bluetooth Speaker, Home Family Party Singing Toys 4,5,6,7,8+ Years Old",
+      "price_usd": 18.99,
+      "url": "https://www.amazon.com/YLL-Karaoke-Machine-Microphones-Christmas/dp/B0CHS2VNHC/ref=zg_bs_g_toys-and-games_d_sccl_15/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/915QiaccDGL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 29
+    },
+    {
+      "key": "B0CDH69RMR",
+      "asin": "B0CDH69RMR",
+      "title": "kidzkube Hair Gem Stamper Kit, Bling Hair Jewels for Girls Toys, Hair Styling Tool with Reusable Shining Diamonds, Birthday Gifts Toys for Girls Ages 3 4 5 6 8-12 (Red Pink)",
+      "price_usd": 15.99,
+      "url": "https://www.amazon.com/Stamper-Styling-Reusable-Diamonds-Birthday/dp/B0CDH69RMR/ref=zg_bs_g_toys-and-games_d_sccl_16/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71KJDAFxLeL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 31
+    },
+    {
+      "key": "B07B6ZN7P8",
+      "asin": "B07B6ZN7P8",
+      "title": "LeapFrog Learning Friends 100 Words Book",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/LeapFrog-Learning-Friends-Words-Green/dp/B07B6ZN7P8/ref=zg_bs_g_toys-and-games_d_sccl_17/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wQb2LWUkL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 33
+    },
+    {
+      "key": "B0DTB2N2D9",
+      "asin": "B0DTB2N2D9",
+      "title": "Crayola Marker Airbrush Spray Art Kit, Arts & Crafts Toys, Holiday Gift | With 8 Washable Markers & 5 Stencils, Arts & Crafts Toys for Kids, Ages 6+, Battery-Powered Sprayer Kids Activities",
+      "price_usd": 14.99,
+      "url": "https://www.amazon.com/Crayola-Marker-Airbrush-Spray-Girls/dp/B0DTB2N2D9/ref=zg_bs_g_toys-and-games_d_sccl_18/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81161P5MeNL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 35
+    },
+    {
+      "key": "B0DWGVM7RY",
+      "asin": "B0DWGVM7RY",
+      "title": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
+      "price_usd": 7.97,
+      "url": "https://www.amazon.com/Ultimate-Strategy-Fast-Paced-Addictive-Perfect/dp/B0DWGVM7RY/ref=zg_bs_g_toys-and-games_d_sccl_19/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71u6VLZgtNL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 37
+    },
+    {
+      "key": "B0G5WBGTWK",
+      "asin": "B0G5WBGTWK",
+      "title": "Tub Works® Ocean Rescue™ Vehicles Light Up Bath Toys, 6 Pack | Water-Activated Light Up Toys Flash & Change Color | Easy-Grip Baby & Toddler Bath Toys | Sensory Toys with Bath Lights for Kids Bath",
+      "price_usd": 13.59,
+      "url": "https://www.amazon.com/Tub-RescueTM-Vehicles-Water-Activated-Easy-Grip/dp/B0G5WBGTWK/ref=zg_bs_g_toys-and-games_d_sccl_20/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81vtMyIpiNL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 39
+    },
+    {
+      "key": "B0D5ZN2YL8",
+      "asin": "B0D5ZN2YL8",
+      "title": "Cupkin Christmas Sticker Book + 8 Coloring Pages | 300+ Holiday Stickers | Original Lay-Flat Sticker Book | Christmas Stickers | 100% Hand Drawn | Christmas Crafts for Kids 3-5 | Stocking Stuffer",
+      "price_usd": 12.73,
+      "url": "https://www.amazon.com/Stickers-Christmas-Activity-Essentials-Coloring/dp/B0D5ZN2YL8/ref=zg_bs_g_toys-and-games_d_sccl_21/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81nKxKdhHtL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 41
+    },
+    {
+      "key": "B0G2KJ8V5R",
+      "asin": "B0G2KJ8V5R",
+      "title": "LEGO Snowman Ornaments 40812 | Christmas Craft, Building Toys, Girls & Boys, Ages 6+, Christmas Tree Decoration with Hanging Rings, 168 pieces",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/LEGO-Ornaments-Christmas-Building-Decorations/dp/B0G2KJ8V5R/ref=zg_bs_g_toys-and-games_d_sccl_23/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mUU78SAJL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 45
+    },
+    {
+      "key": "B084Y3DLFJ",
+      "asin": "B084Y3DLFJ",
+      "title": "Crayola Color Wonder Magic Light Brush, Mess Free Painting for Toddlers | Holiday Gift for Toddlers, Toddler Paint Set, Learning Art Toys, Arts & Crafts, Kids Activities, Ages 3+",
+      "price_usd": 17.69,
+      "url": "https://www.amazon.com/Crayola-Color-Wonder-Magic-Painting/dp/B084Y3DLFJ/ref=zg_bs_g_toys-and-games_d_sccl_26/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81q13+KL29L._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 51
+    },
+    {
+      "key": "B00000DMF5",
+      "asin": "B00000DMF5",
+      "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game for Kids, Gifts for Boys and Girls, Ages 3 & Up (Amazon Exclusive)",
+      "price_usd": 10.49,
+      "url": "https://www.amazon.com/Hasbro-Gaming-Kingdom-Adventures-Exclusive/dp/B00000DMF5/ref=zg_bs_g_toys-and-games_d_sccl_30/142-7230297-3411754?psc=1",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vGU+mvweL._AC_UL300_SR300,200_.jpg",
+      "source": "amazon",
+      "category": "Toys & Games 玩具",
+      "rank": 59
+    },
+    {
+      "key": "trend:mendoza",
+      "asin": "trend:mendoza",
+      "title": "mendoza",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=mendoza&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 1
+    },
+    {
+      "key": "trend:c.d. guadalajara",
+      "asin": "trend:c.d. guadalajara",
+      "title": "c.d. guadalajara",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=c.d.%20guadalajara&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 2
+    },
+    {
+      "key": "trend:ty france",
+      "asin": "trend:ty france",
+      "title": "ty france",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=ty%20france&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 3
+    },
+    {
+      "key": "trend:alec burleson",
+      "asin": "trend:alec burleson",
+      "title": "alec burleson",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=alec%20burleson&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 4
+    },
+    {
+      "key": "trend:matt gay",
+      "asin": "trend:matt gay",
+      "title": "matt gay",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=matt%20gay&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 5
+    },
+    {
+      "key": "trend:mlb free agents",
+      "asin": "trend:mlb free agents",
+      "title": "mlb free agents",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=mlb%20free%20agents&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 6
+    },
+    {
+      "key": "trend:4 earthquakes",
+      "asin": "trend:4 earthquakes",
+      "title": "4 earthquakes",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=4%20earthquakes&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 7
+    },
+    {
+      "key": "trend:randy arozarena",
+      "asin": "trend:randy arozarena",
+      "title": "randy arozarena",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=randy%20arozarena&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 9
+    },
+    {
+      "key": "trend:simone biles",
+      "asin": "trend:simone biles",
+      "title": "simone biles",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=simone%20biles&i=fashion",
       "image_url": "",
       "source": "google_trends",
       "category": "Trending Search 热门搜索",
