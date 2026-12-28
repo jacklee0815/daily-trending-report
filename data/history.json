@@ -1,94 +1,4 @@
 {
-  "2026-12-14": [
-    {
-      "key": "trend:fred vasseur",
-      "asin": "trend:fred vasseur",
-      "title": "fred vasseur",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=fred%20vasseur&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 1
-    },
-    {
-      "key": "trend:seattle weather",
-      "asin": "trend:seattle weather",
-      "title": "seattle weather",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=seattle%20weather&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 2
-    },
-    {
-      "key": "trend:covid symptoms",
-      "asin": "trend:covid symptoms",
-      "title": "covid symptoms",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=covid%20symptoms&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 3
-    },
-    {
-      "key": "trend:jason sudeikis",
-      "asin": "trend:jason sudeikis",
-      "title": "jason sudeikis",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=jason%20sudeikis&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 4
-    },
-    {
-      "key": "trend:florida state seminoles football",
-      "asin": "trend:florida state seminoles football",
-      "title": "florida state seminoles football",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=florida%20state%20seminoles%20football&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 7
-    },
-    {
-      "key": "trend:st louis weather",
-      "asin": "trend:st louis weather",
-      "title": "st louis weather",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=st%20louis%20weather&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 8
-    },
-    {
-      "key": "trend:new york weather",
-      "asin": "trend:new york weather",
-      "title": "new york weather",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=new%20york%20weather&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 9
-    },
-    {
-      "key": "trend:new york traffic",
-      "asin": "trend:new york traffic",
-      "title": "new york traffic",
-      "price_usd": 0.0,
-      "url": "https://www.amazon.com/s?k=new%20york%20traffic&i=fashion",
-      "image_url": "",
-      "source": "google_trends",
-      "category": "Trending Search 热门搜索",
-      "rank": 10
-    }
-  ],
   "2026-12-15": [
     {
       "key": "B0G36VXNGX",
@@ -3101,6 +3011,118 @@
       "title": "james hagens",
       "price_usd": 0.0,
       "url": "https://www.amazon.com/s?k=james%20hagens&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 10
+    }
+  ],
+  "2026-12-28": [
+    {
+      "key": "trend:bhayshul tuten",
+      "asin": "trend:bhayshul tuten",
+      "title": "bhayshul tuten",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=bhayshul%20tuten&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 1
+    },
+    {
+      "key": "trend:jerry jones",
+      "asin": "trend:jerry jones",
+      "title": "jerry jones",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=jerry%20jones&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 2
+    },
+    {
+      "key": "trend:george pickens",
+      "asin": "trend:george pickens",
+      "title": "george pickens",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=george%20pickens&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 3
+    },
+    {
+      "key": "trend:ceedee lamb",
+      "asin": "trend:ceedee lamb",
+      "title": "ceedee lamb",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=ceedee%20lamb&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 4
+    },
+    {
+      "key": "trend:météo demain",
+      "asin": "trend:météo demain",
+      "title": "météo demain",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=m%C3%A9t%C3%A9o%20demain&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 5
+    },
+    {
+      "key": "trend:clima para amanhã",
+      "asin": "trend:clima para amanhã",
+      "title": "clima para amanhã",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=clima%20para%20amanh%C3%A3&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 6
+    },
+    {
+      "key": "trend:tina fey",
+      "asin": "trend:tina fey",
+      "title": "tina fey",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=tina%20fey&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 7
+    },
+    {
+      "key": "trend:richard branson",
+      "asin": "trend:richard branson",
+      "title": "richard branson",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=richard%20branson&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 8
+    },
+    {
+      "key": "trend:columbus blue jackets",
+      "asin": "trend:columbus blue jackets",
+      "title": "columbus blue jackets",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=columbus%20blue%20jackets&i=fashion",
+      "image_url": "",
+      "source": "google_trends",
+      "category": "Trending Search 热门搜索",
+      "rank": 9
+    },
+    {
+      "key": "trend:grizzlies - lakers",
+      "asin": "trend:grizzlies - lakers",
+      "title": "grizzlies - lakers",
+      "price_usd": 0.0,
+      "url": "https://www.amazon.com/s?k=grizzlies%20-%20lakers&i=fashion",
       "image_url": "",
       "source": "google_trends",
       "category": "Trending Search 热门搜索",
